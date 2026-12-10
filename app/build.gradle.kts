@@ -32,7 +32,7 @@ android {
         }
         applicationId = "org.veejr.simpleveej"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 9
         versionName = "0.2.7"
         buildConfigField("String", "DEFAULT_INSTANCE_URL", "\"https://veejr.dyndns-server.com\"")
