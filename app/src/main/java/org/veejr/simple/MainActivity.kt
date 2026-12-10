@@ -370,12 +370,17 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun optionalPermissions(): List<String> =
+    // Asked for with camera and microphone, but a call goes ahead without them.
+    private fun optionalPermissions(): List<String> = buildList {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            listOf(Manifest.permission.POST_NOTIFICATIONS)
-        } else {
-            emptyList()
+            add(Manifest.permission.POST_NOTIFICATIONS)
         }
+        // From Android 17, reaching another phone on the same Wi-Fi needs this.
+        // Without it the call still connects, through the router or a relay.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.CINNAMON_BUN) {
+            add(Manifest.permission.ACCESS_LOCAL_NETWORK)
+        }
+    }
 
     private fun hasPermission(permission: String) =
         ContextCompat.checkSelfPermission(this, permission) == PackageManager.PERMISSION_GRANTED
