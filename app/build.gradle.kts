@@ -21,7 +21,12 @@ if (releaseSigningPropertiesFile.exists()) {
 
 android {
     namespace = "org.veejr.simple"
-    compileSdk = 37
+    // Compose 1.13 needs the 37.1 platform or later.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         // WebRTC's native library is ~11 MB per processor type. Phones are
