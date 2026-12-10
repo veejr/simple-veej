@@ -43,9 +43,10 @@ export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 
 The debug build defaults to `http://127.0.0.1:4000`; run
 `adb reverse tcp:4000 tcp:4000` so the phone reaches Phoenix on the development machine.
-Release builds default to the production instance and require HTTPS.
-Use the actual instance URL (`https://veejr.dyndns-server.com`), not the
-`https://veejr.com` redirect: the native client intentionally refuses redirects.
+Release builds default to the production instance, `https://anybodyaround.com`,
+and require HTTPS. Use an instance's actual URL, not one that redirects to it:
+the native client intentionally refuses redirects (`https://veejr.com`, for
+example, redirects).
 
 ### Push (optional)
 
