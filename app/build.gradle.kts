@@ -38,8 +38,8 @@ android {
         applicationId = "org.veejr.simpleveej"
         minSdk = 26
         targetSdk = 37
-        versionCode = 12
-        versionName = "0.2.10"
+        versionCode = 13
+        versionName = "0.2.11"
         buildConfigField("String", "DEFAULT_INSTANCE_URL", "\"https://anybodyaround.com\"")
         buildConfigField("boolean", "ALLOW_HTTP", "false")
 
