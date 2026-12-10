@@ -40,7 +40,7 @@ android {
         targetSdk = 37
         versionCode = 12
         versionName = "0.2.10"
-        buildConfigField("String", "DEFAULT_INSTANCE_URL", "\"https://veejr.dyndns-server.com\"")
+        buildConfigField("String", "DEFAULT_INSTANCE_URL", "\"https://anybodyaround.com\"")
         buildConfigField("boolean", "ALLOW_HTTP", "false")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

@@ -3,8 +3,9 @@
 ## Identify the failing stage
 
 1. **Cannot sign in:** open the configured instance in the phone's browser.
-   Use `https://veejr.dyndns-server.com`, not `https://veejr.com`; the latter
-   redirects and native authenticated clients intentionally refuse redirects.
+   Use the instance's actual URL (by default `https://anybodyaround.com`), not
+   one that redirects, such as `https://veejr.com`: native authenticated
+   clients intentionally refuse redirects.
    Check the actual hostname, HTTPS certificate, network and credentials.
 2. **Calling never reaches the other person:** verify the server advertises
    `extensions.calls = 1` at `/api/v1/capabilities`. The authenticated websocket
