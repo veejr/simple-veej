@@ -30,7 +30,7 @@ usually by whoever hands over the phone.
 
 ## Build
 
-Use the checked-in Gradle wrapper and Android SDK 35. The daemon configuration
+Use the checked-in Gradle wrapper and Android SDK 37 (the app targets API 36). The daemon configuration
 requests JetBrains JDK 21; the Kotlin/Java toolchain targets JDK 17. Gradle can
 provision these toolchains, so the first build needs network access.
 On Apple Silicon without Rosetta,
